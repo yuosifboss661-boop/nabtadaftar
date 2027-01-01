@@ -1,0 +1,39 @@
+{
+  "name": "دفتر نبتة — Daftra Nabta | نظام محاسبة محطة الوقود",
+  "short_name": "دفتر نبتة",
+  "description": "نظام محاسبة محطة الوقود بدون إنترنت: فصل البنزين والجازولين، توقيع SHA-256، منع تكرار إشعارات بنكك وفوري، ومزامنة الورديات الموقّعة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09111f",
+  "theme_color": "#132b54",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+دليل التحديث والفهرسة لموقع «دفتر نبتة»
+=======================================
+الرابط الرسمي المعتمد: https://nabtadaftar.netlify.app/
+
+1) تحديث موقعك على Netlify:
+   - فك ضغط ملف nabtadaftar-pwa-ready.zip
+   - افتح موقعك في Netlify -> تبويب Deploys -> اسحب المجلد المفكوك وأفلته للتحديث.
+
+2) إثبات الملكية والفهرسة في Google Search Console:
+   - افتح https://search.google.com/search-console بحسابك: yuosif.boss661@gmail.com
+   - أضف الموقع عبر «بادئة عنوان URL»: https://nabtadaftar.netlify.app/
+   - إذا طلب قوقل علامة HTML للتحقق (google-site-verification)، انسخ السطر وأرسله لي لأدمجه لك فوراً في index.html.
+   - بعد التحقق: افتح «ملفات Sitemap» وأرسل: sitemap.xml
+   - ثم اضغط «فحص عنوان URL» -> «طلب الفهرسة» (Request Indexing).
+
+البصمة الرقمية (SHA-256):
+index.html: 2cafd05dca55904d7e8b30fce040ee84bce3896b5a706c135b5f0bdcc3926bc1
